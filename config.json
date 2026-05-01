@@ -1,0 +1,30 @@
+{
+  "_info": "Configuration du bot football - mode smart",
+
+  "_auth": "⚠️ Remplace par tes nouvelles clés (surtout Telegram)",
+  "api_key": "948f7512a245d20ae59c23239de401df0c56a923",
+  "telegram_token": "8696143933:AAFVLe7WBKkEG2VJfYmbtjycO58GuX1nWr0",
+  "telegram_chat_id": "934623383",
+
+  "_seuils_domination": "Critères pour déclencher une alerte",
+  "xg_min": 1.2,
+  "xg_spike": 0.3,
+  "tirs_cadres_min": 4,
+  "possession_min": 58,
+  "corners_recents": 2,
+  "score_alerte_min": 3,
+
+  "_timing_classique": "Paramètres de base",
+  "minute_min": 25,
+  "cooldown_sec": 600,
+
+  "_smart_mode": "Optimisation pour économiser les requêtes API",
+  "scan_interval_sec": 600,
+  "tracking_interval_sec": 180,
+  "max_matchs_suivis": 3,
+  "max_requetes_jour": 90,
+
+  "_horaires": "Plage d'activité du bot",
+  "active_start_hour": 11,
+  "active_end_hour": 23
+}
